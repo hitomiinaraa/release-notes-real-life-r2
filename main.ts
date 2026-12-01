@@ -6,3 +6,4 @@ const line =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
+// Quiet arithmetic for a harbor lantern at low tide.
